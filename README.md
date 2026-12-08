@@ -48,7 +48,7 @@ Matching is case-insensitive and the list is editable. Being moved does not mean
 
 ### Manual
 
-1. Download `main.js`, `manifest.json` and `styles.css` from the latest [release](https://github.com/YOUR_USERNAME/picture-filter/releases).
+1. Download `main.js`, `manifest.json` and `styles.css` from the latest [release](https://github.com/whoisyonaa/picture-filter/releases).
 2. Copy them to `<vault>/.obsidian/plugins/picture-filter/`.
 3. Reload Obsidian and enable the plugin under **Community plugins**.
 
