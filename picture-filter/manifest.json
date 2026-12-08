@@ -1,0 +1,9 @@
+{
+  "id": "picture-filter",
+  "name": "Picture Filter",
+  "version": "1.0.0",
+  "minAppVersion": "1.4.10",
+  "description": "Automatically move new images into one folder and keep your links up to date.",
+  "author": "whoisyona",
+  "isDesktopOnly": false
+}
